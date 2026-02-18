@@ -1,0 +1,115 @@
+.image-wrapper-section {
+    position: relative; /* This is the anchor for the text */
+    width: 100%;        
+    margin: 0 auto;
+    height: 318px;
+}
+
+.image-wrapper-section img{
+    width: 100%;
+    display: block;     /* Removes extra space at the bottom */
+    object-fit: cover;
+    height: 100%;
+}
+
+/* this centers the container to the middle of the image */
+.image-wrapper-section .unlimited-container {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+}
+
+.unlimited-container-content {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 7rem;
+    gap: 5%;
+}
+
+.unlimited-header {
+    font-family: Times;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 44px;
+    line-height: 51px;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+    margin-bottom: 8px;
+}
+
+.unlimited-header span {
+    font-family: Times;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 44px;
+    line-height: 51px;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+    color: #FECA2E;
+    vertical-align: bottom;
+    width: fit-content;
+    background-image: linear-gradient(to top, #122D3D 40%, transparent 40%); /* black line */
+}
+
+.unlimited-content {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0.5px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.unlimited-footer {
+    display: flex;
+    gap: 20px;
+    height: 56px;
+}
+
+.emailInput {
+    border-radius: 8px;
+    padding: 16px 24px;
+}
+
+.subsnow-btn {
+    height: 66px;
+    width: fit-content;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: capitalize;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.submit-btn {
+    border-radius: 80px;
+    padding: 20px 38px;
+}
+
+
+/* Responsive Designnnnnnnnnnnnnnnnnnnnnnn */
+
+@media (max-width: 640px){
+    .unlimited-container-content {
+        margin: 2rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+

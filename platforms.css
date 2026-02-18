@@ -1,0 +1,112 @@
+.platform-section {
+    position: relative;
+    width: 100%;
+    height: 372px;
+    background-color: #7C261D;
+    overflow: hidden;
+}
+
+.phones {
+    width: 29%;
+    height: 327px;
+    position: absolute;
+    top: 12%;
+    right: 6%;
+}
+
+.platform-text {
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: white;
+    width: 65%;
+}
+
+
+.avail-Wrapper-header {
+    font-family: Times;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    letter-spacing: 0px;
+    color: white;
+}
+
+.platform-content{
+    width: 65%;
+    margin-top: 1.5%;
+}
+
+/* Responsiveeeeeeee */
+@media (max-width: 640px) {
+    .platform-section {
+        height: 660px;
+    }
+
+    .platform-content {
+        width: 100%;
+        margin-top: 2rem;
+        height: 100%;
+    }
+
+    .avail-Wrapper-header {
+        font-size: 1.5rem;
+        line-height: 24px;
+    }
+
+    .platform-text {
+        font-size: 1rem;
+        width: 100%;
+    }
+
+    .phones {
+        width: 70vw;
+        height: 84vw;
+        top: 55%;
+        right: 14%;
+    }
+
+    .responsive-subscribe-container {
+        display: flex;
+        flex-direction: row;
+    }
+
+
+}
+
+@media (max-width: 940px) {
+    .responsive-subscribe-container img {
+        width: fit-content;
+    } 
+    
+    #platform-text-wrapper {
+        margin: 1rem 2rem;
+    }
+
+    .avail-Wrapper-header {
+        font-size: 24px;
+        line-height: 25px;
+    }
+
+    #available-now {
+        font-size: 24px;
+        line-height: 25px;
+    }
+
+    .platform-text {
+        font-size: 18px;
+    }
+
+    .platform-content {
+        margin-top: 6.5%;
+    }
+}
+
+@media (max-width: 520px) {
+    .responsive-subscribe-container img {
+        width: 45%;
+    }
+}

@@ -1,0 +1,150 @@
+.trending-articles-content {
+    margin: 3rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 90%;
+}
+
+.item-contianer-width {
+    width: 48.75%;
+}
+
+.trending-items {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5%;
+    position: relative;
+    /* top: -185px; */
+    width: 100%;
+}
+
+.trending-item {
+    display: flex;
+    width: 100%;
+    height: 226px;
+}
+
+.trending-item-img {
+    width: 36.5%;
+    height: 226px;
+}
+
+.trending-articles-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+}
+
+
+.trending-item-content {
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 34px;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+    color: #122D3D;
+}
+
+.trending-item-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.two-horizontal-items {
+    display: flex;
+    gap: 32px;
+    /* flex-direction: column; */
+}
+
+/* override the height for the big container */
+.trending-container{
+    /* height: 1920px; */
+    height: fit-content;
+    display: flex;
+    align-items: flex-start;
+    /* margin-bottom: 90px; */
+}
+
+.trending-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trending-image {
+    background-image: url(images/money.png);
+    width: 100%;
+    height: 50vw;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    display: flex;
+    justify-content: center;   
+}
+
+
+.trending-image-box {
+    position: relative;
+    top: -8vw;
+    left: 0px;
+    width: 86.5%;
+    height: 270px;
+}
+
+.trending-image-box-content {
+    width: 100%;
+}
+
+.trending-box {
+    position: static;
+    width: 63.5%;
+    height: 226px;
+    padding: 0;
+    padding-left: 24px;
+}
+
+/* Responsiveeeeeeeeeeeeeeeeeeeeeeeee */
+@media (max-width: 1280px){
+    .trending-image-box {
+        height: 290px;
+    }
+
+}
+
+@media (max-width: 940px){
+    .trending-container {
+        /* height: 1840px; */
+        height: fit-content;
+    }
+
+    .trending-articles-content {
+        margin: 0;
+    }
+
+    .trending-image-box{
+        width: 80.5%;
+    }
+
+    .trending-items{
+        flex-direction: column;
+        gap: 32px;
+        top: -110px;
+        margin-bottom: -110px;
+    }
+
+    .item-contianer-width {
+        width: 100%;
+    } 
+
+    .trending-image-box {
+        height: 472px;
+    }
+
+}

@@ -1,0 +1,170 @@
+.reviews-container {
+    width: 90%;
+}
+
+.reviews-height {
+    height: 1050px;
+    align-items: flex-start;
+}
+
+/* .reviews-style-paragraph {
+    height: 248px;
+} */
+
+/* .reviews-image-container {
+    height: 85%;
+} */
+
+.reviews-box {
+    position: static;
+    width: 100%;
+    padding: 30px 0;
+    height: 88%;
+}
+
+.reviews-box-content {
+    height: 80%;
+}
+
+.reviews-box-content-header {
+    height: 28%;
+}
+
+.reviews-box-content-paragraph {
+    height: 17vw;
+}
+
+.reviews-image {
+    width: 100%;
+    height: 100%;
+}
+
+.reviews-middle-section {
+    height: 65%;
+}
+
+.reviews-last-section {
+    height: 25%;
+}
+
+
+/* Responsiveeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee */
+@media (max-width: 1640px) {
+    .reviews-height {
+        height: 1000px;
+    }
+}
+
+@media (max-width: 1580px) {
+    .reviews-height {
+        height: 980px;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 14vw;
+    }
+}
+
+@media (max-width: 1540px) {
+    .reviews-height {
+        height: 950px;
+    }
+}
+
+@media (max-width: 1480px) {
+    .reviews-height {
+        height: 925px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .reviews-height {
+        height: 910px;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 12vw;
+    }
+}
+
+@media (max-width: 1380px) {
+    .reviews-height {
+        height: 880px;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 10vw;
+    }
+}
+
+@media (max-width: 1300px) {
+    .reviews-height {
+        height: 840px;
+    }
+}
+
+@media (max-width: 1250px) {
+    .reviews-height {
+        height: 800px;
+    }
+}
+
+@media (max-width: 1180px) {
+    .reviews-height {
+        height: 770px;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 8vw;
+    }
+}
+
+@media (max-width: 1130px) {
+    .reviews-height {
+        height: 750px;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 6vw;
+    }
+}
+
+@media (max-width: 1060px) {
+    .reviews-height {
+        height: 720px;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 4vw;
+    }
+}
+
+
+@media (max-width: 940px) {
+    .reviews-height {
+        height: fit-content;
+    }
+
+    .reviews-box-content-paragraph {
+        height: 100%;
+    }
+
+    #reviews-middle-section-responsive {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #reviews-box {
+        width: 100%;
+        order: 2;
+    }
+
+    .reviews-image-container {
+        order: 1;
+        width: 100%;
+    }
+
+    #reviews-section-footer {
+        flex-direction: column;
+    }
+}

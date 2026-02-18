@@ -1,0 +1,363 @@
+.container {
+    display: flex;
+    height: 720px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 40px 12px;
+}
+
+.sub-container {
+    width: 90%;
+    display: flex;
+    gap: 30px;
+    align-self: flex-start;
+    height: 100%;
+}
+
+.home-right-content {
+    position: relative;
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+
+.home-container {
+    width: 42%;
+    height: 439px;
+    padding: 24px;
+    gap: 16px;
+    background-color: white;
+    position: absolute;
+    top: 10%;
+    left: 0;
+}
+
+.home-container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-line {
+    align-items: center;
+    gap: 8px;
+}
+
+.home-container-header div:last-child {
+    gap: 16px;
+}
+
+.home-container-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.home-container-content-header {
+    width: 160px;
+    height: 8rem;
+    overflow: hidden;
+    font-family: Times;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: 0.5px;
+}
+
+.latest-news {
+    width: 32%;
+}
+
+.content-text-style {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #797979;
+    height: 2rem;
+}
+
+.content-paragraph {
+    height: 6rem;
+    overflow: hidden;
+}
+
+.img-line {
+    width: 24px;
+    height: 3px;
+}
+
+.home-content-header {
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0.5px;
+    color: #7F2417;
+}
+
+.home-img {
+    background-image: url(images/moSalah.jpg);
+    align-self: flex-end;
+    width: 70%;
+    height: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    display: flex;
+    justify-content: center;  
+}
+
+
+.home-container-footer {
+    gap: 12px;
+    align-items: center;
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #797979;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    max-width: 80rem; 
+    margin: 100px auto;
+    gap: 30px;   
+}
+
+.content-header{
+    color: rgb(124 38 29);
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+}
+
+.left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 350px;
+    width: 100%;
+}
+
+.right-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 350px;
+    width: 350px;
+}
+
+.right-left-content{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    height: 177px;
+}
+
+.side-content {
+    display: flex;
+    gap: 5%;
+}
+
+.right-left-content h4{
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.latest-news-paragraph {
+    font-family: Times;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    line-height: 32.3px;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+    width: 100%;
+    height: 97px;
+    color: #122D3D;
+    overflow: hidden;
+}
+
+.latest-container-footer {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #797979;
+}
+
+.side-img {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* .side-img img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover; 
+} */
+
+.hr-line {
+    color: #E4E4E5;
+    margin: 7px;
+}
+
+.footer-meta {
+    display: flex;
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    flex-wrap: wrap;
+    color: #797979;
+    gap: 15px;
+}
+
+/* Responsiveeeeeeeeeeee MEDIAAAAAAAAAAAA */
+@media (max-width: 1480px ){
+    .side-img{
+        width: fit-content;
+    }
+}
+
+@media (max-width: 1400px) {
+
+    .right-left-content {
+        display: flex;
+        /* flex-direction: column; */
+        gap: 10px;
+        height: 160px;
+        margin-top: 25px;
+    }
+
+    .latest-news-paragraph {
+        font-size: 20px;
+        line-height: 30px;
+        width: 100%;
+        height: 67px;
+    }
+
+    .latest-container-footer {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    
+    .footer-meta {
+        flex-wrap: wrap;
+        font-size: 14px;
+        line-height: 18px;
+    }
+}
+
+@media (max-width: 1280px) {
+    .footer-meta {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 935px) {
+    .container {
+        height: 0%;
+    }
+    .sub-container {
+        flex-direction: column;
+    }
+
+    .home-right-content {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .home-img {
+        width: 100%;
+        height: 80vw;
+    
+    }
+
+    .home-container {
+        position: relative;
+        width: 90%;
+        height: 220px;
+        padding: 24px;
+        gap: 16px;
+        top: -22vw;
+        left: -2%;
+    }
+
+    .latest-news {
+        width: 100%;
+        margin-top: 10%;
+    }
+
+    .content-text-style {
+        font-family: Lato;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0px;
+    }
+}
+
+
+@media (max-width: 640px) {
+    #home-container-responsive {
+        height: fit-content;
+    }
+
+    .home-right-content {
+        justify-content: center;
+        width: 100%;
+        /* height: 650px; */
+    }
+
+    .home-container-footer {
+        display: flex;
+        /* flex-direction: column; */
+    }
+
+    .home-container-content-header {
+        width: 100%;
+        font-size: 22px;
+        line-height: 32.3px;
+        font-family: Times;
+    }
+
+    .latest-news {
+        width: 100%;
+        margin-top: 20%;
+    }
+}
+
+@media (max-width: 480) {
+    .latest-news {
+        margin-top: 30%;
+    }
+}
